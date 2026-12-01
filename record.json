@@ -1,0 +1,627 @@
+{
+  "seed": 7,
+  "steps": 1050,
+  "events": [
+    {
+      "kind": "gather",
+      "day": 1,
+      "text": "WOOD +12, STONE +4"
+    },
+    {
+      "kind": "craft",
+      "day": 1,
+      "text": "AXE crafted (2 WOOD, 1 STONE)"
+    },
+    {
+      "kind": "craft",
+      "day": 2,
+      "text": "TORCH crafted (1 WOOD)"
+    },
+    {
+      "kind": "craft",
+      "day": 2,
+      "text": "CAMPFIRE lit (3 WOOD, 2 STONE)"
+    },
+    {
+      "kind": "craft",
+      "day": 3,
+      "text": "SPEAR crafted (2 WOOD, 1 STONE)"
+    },
+    {
+      "kind": "craft",
+      "day": 3,
+      "text": "SHELTER built (6 WOOD, 2 STONE)"
+    },
+    {
+      "kind": "craft",
+      "day": 4,
+      "text": "BOW crafted (2 WOOD, 1 HIDE)"
+    },
+    {
+      "kind": "craft",
+      "day": 4,
+      "text": "SNARE set (1 WOOD, 1 BONE)"
+    },
+    {
+      "kind": "craft",
+      "day": 5,
+      "text": "DRYING RACK built (4 WOOD, 1 STONE)"
+    },
+    {
+      "kind": "craft",
+      "day": 5,
+      "text": "SMOKER built (4 WOOD, 3 STONE)"
+    },
+    {
+      "kind": "craft",
+      "day": 6,
+      "text": "WALL raised (8 WOOD)"
+    },
+    {
+      "kind": "craft",
+      "day": 6,
+      "text": "BEACON FRAME raised (6 WOOD, 4 STONE)"
+    },
+    {
+      "kind": "night",
+      "day": 2,
+      "text": "2 wolves repelled — GREYMAW LUNGES AT THE FIRE"
+    },
+    {
+      "kind": "night",
+      "day": 3,
+      "text": "2 wolves repelled — GREYMAW HOWLS AT THE EDGE"
+    },
+    {
+      "kind": "night",
+      "day": 4,
+      "text": "1 wolf repelled — GREYMAW CIRCLES THE FIRE"
+    },
+    {
+      "kind": "night",
+      "day": 5,
+      "text": "2 wolves repelled — GREYMAW FEINTS"
+    },
+    {
+      "kind": "night",
+      "day": 6,
+      "text": "2 wolves repelled — GREYMAW LUNGES AT THE FIRE"
+    },
+    {
+      "kind": "night",
+      "day": 7,
+      "text": "1 wolf repelled — GREYMAW LUNGES AT THE FIRE"
+    },
+    {
+      "kind": "dawn",
+      "day": 8,
+      "text": "DAY 8 DAWNS — NIGHTS SURVIVED 7 · WOLVES REPELLED 12 · BEACON 3/5"
+    }
+  ],
+  "shots": [
+    {
+      "name": "1-cover.jpg",
+      "bytes": 105549,
+      "sha256": "4a2b7d38ef6e1eb95bc3d2e1163e24164022c47d3dfaa8c85dd926bcc7338e00",
+      "quality": 82,
+      "info": {
+        "name": "cover",
+        "ok": true,
+        "mismatches": [],
+        "day": 7,
+        "hour": 20,
+        "label": "DAY 7 — DUSK",
+        "state": {
+          "day": 7,
+          "hour": 20,
+          "health": 82,
+          "hunger": 64,
+          "warmth": 71,
+          "wood": 18,
+          "stone": 12,
+          "berries": 9,
+          "herbs": 8,
+          "meat": 2,
+          "fish": 1,
+          "fireFuel": 10,
+          "fireRadius": 12,
+          "shelterBuilt": true,
+          "spearReady": true,
+          "beaconStage": 3,
+          "wolfDistance": null,
+          "dawnIn": "10:00",
+          "wolvesCircling": 0
+        },
+        "health": 82,
+        "hunger": 64,
+        "warmth": 71,
+        "wood": 18,
+        "stone": 12,
+        "berries": 9,
+        "herbs": 8,
+        "meat": 2,
+        "fish": 1,
+        "fireRadius": 12,
+        "fireFuel": 10,
+        "fireStatus": {
+          "fuel": 10,
+          "radius": 12,
+          "wolfDistance": null,
+          "dawnIn": "10:00",
+          "wolvesCircling": 0
+        },
+        "bossMove": null,
+        "bossTurns": null,
+        "beaconStage": 3,
+        "totals": {
+          "woodGathered": 118,
+          "stoneGathered": 64,
+          "berriesGathered": 53,
+          "herbsGathered": 31,
+          "fishCaught": 14,
+          "meatCooked": 11,
+          "crafted": 13,
+          "wolvesRepelled": 12,
+          "nightsSurvived": 7,
+          "hidesTaken": 6,
+          "bonesTaken": 9
+        },
+        "recipes": 32,
+        "creatures": [
+          {
+            "name": "GREYMAW",
+            "kind": "wolf boss",
+            "danger": 5,
+            "count": 1
+          },
+          {
+            "name": "ASHEN",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRAMBLE",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "FROST",
+            "kind": "wolf",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "TUSK",
+            "kind": "boar",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRISTLE",
+            "kind": "boar",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "URSOK",
+            "kind": "bear",
+            "danger": 4,
+            "count": 1
+          },
+          {
+            "name": "KRAA",
+            "kind": "raven",
+            "danger": 1,
+            "count": 3
+          },
+          {
+            "name": "VIPER",
+            "kind": "snake",
+            "danger": 2,
+            "count": 2
+          }
+        ],
+        "hit": {
+          "target": "BRAMBLE",
+          "damage": 12,
+          "pickup": "+2 WOOD",
+          "lunger": "ASHEN",
+          "bossMove": "LUNGE AT THE FIRE",
+          "bossTurns": 3
+        },
+        "events": 35
+      }
+    },
+    {
+      "name": "2-night.jpg",
+      "bytes": 105195,
+      "sha256": "d9c32efce6378f4039d3a1def82e5d66a405a901a4c4208213fde9afe615aaba",
+      "quality": 82,
+      "info": {
+        "name": "night",
+        "ok": true,
+        "mismatches": [],
+        "day": 7,
+        "hour": 4.03,
+        "label": "DAY 7 — NIGHT",
+        "state": {
+          "day": 7,
+          "hour": 4.03,
+          "health": 82,
+          "hunger": 48,
+          "warmth": 64,
+          "wood": 18,
+          "stone": 12,
+          "berries": 7,
+          "herbs": 8,
+          "meat": 2,
+          "fish": 1,
+          "fireFuel": 6,
+          "fireRadius": 9,
+          "wolfDistance": 11,
+          "dawnIn": "1:58",
+          "wolvesCircling": 2,
+          "bossMove": "LUNGE AT THE FIRE",
+          "bossTurns": 2,
+          "shelterBuilt": true,
+          "spearReady": true,
+          "beaconStage": 3
+        },
+        "health": 82,
+        "hunger": 48,
+        "warmth": 64,
+        "wood": 18,
+        "stone": 12,
+        "berries": 7,
+        "herbs": 8,
+        "meat": 2,
+        "fish": 1,
+        "fireRadius": 9,
+        "fireFuel": 6,
+        "fireStatus": {
+          "fuel": 6,
+          "radius": 9,
+          "wolfDistance": 11,
+          "dawnIn": "1:58",
+          "wolvesCircling": 2
+        },
+        "bossMove": "LUNGE AT THE FIRE",
+        "bossTurns": 2,
+        "beaconStage": 3,
+        "totals": {
+          "woodGathered": 118,
+          "stoneGathered": 64,
+          "berriesGathered": 53,
+          "herbsGathered": 31,
+          "fishCaught": 14,
+          "meatCooked": 11,
+          "crafted": 13,
+          "wolvesRepelled": 12,
+          "nightsSurvived": 7,
+          "hidesTaken": 6,
+          "bonesTaken": 9
+        },
+        "recipes": 32,
+        "creatures": [
+          {
+            "name": "GREYMAW",
+            "kind": "wolf boss",
+            "danger": 5,
+            "count": 1
+          },
+          {
+            "name": "ASHEN",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRAMBLE",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "FROST",
+            "kind": "wolf",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "TUSK",
+            "kind": "boar",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRISTLE",
+            "kind": "boar",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "URSOK",
+            "kind": "bear",
+            "danger": 4,
+            "count": 1
+          },
+          {
+            "name": "KRAA",
+            "kind": "raven",
+            "danger": 1,
+            "count": 3
+          },
+          {
+            "name": "VIPER",
+            "kind": "snake",
+            "danger": 2,
+            "count": 2
+          }
+        ],
+        "hit": null,
+        "events": 35
+      }
+    },
+    {
+      "name": "3-ledger.jpg",
+      "bytes": 141341,
+      "sha256": "00f9ec87168ba61438078810bc221fa1d40eb4047be41e06fda9c8232394309c",
+      "quality": 82,
+      "info": {
+        "name": "ledger",
+        "ok": true,
+        "mismatches": [],
+        "day": 7,
+        "hour": 20,
+        "label": "DAY 7 — DUSK",
+        "state": {
+          "day": 7,
+          "hour": 20,
+          "health": 82,
+          "hunger": 64,
+          "warmth": 71,
+          "wood": 18,
+          "stone": 12,
+          "berries": 9,
+          "herbs": 8,
+          "meat": 2,
+          "fish": 1,
+          "fireFuel": 10,
+          "fireRadius": 12,
+          "shelterBuilt": true,
+          "spearReady": true,
+          "beaconStage": 3,
+          "wolfDistance": null,
+          "dawnIn": "10:00",
+          "wolvesCircling": 0
+        },
+        "health": 82,
+        "hunger": 64,
+        "warmth": 71,
+        "wood": 18,
+        "stone": 12,
+        "berries": 9,
+        "herbs": 8,
+        "meat": 2,
+        "fish": 1,
+        "fireRadius": 12,
+        "fireFuel": 10,
+        "fireStatus": {
+          "fuel": 10,
+          "radius": 12,
+          "wolfDistance": null,
+          "dawnIn": "10:00",
+          "wolvesCircling": 0
+        },
+        "bossMove": null,
+        "bossTurns": null,
+        "beaconStage": 3,
+        "totals": {
+          "woodGathered": 118,
+          "stoneGathered": 64,
+          "berriesGathered": 53,
+          "herbsGathered": 31,
+          "fishCaught": 14,
+          "meatCooked": 11,
+          "crafted": 13,
+          "wolvesRepelled": 12,
+          "nightsSurvived": 7,
+          "hidesTaken": 6,
+          "bonesTaken": 9
+        },
+        "recipes": 32,
+        "creatures": [
+          {
+            "name": "GREYMAW",
+            "kind": "wolf boss",
+            "danger": 5,
+            "count": 1
+          },
+          {
+            "name": "ASHEN",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRAMBLE",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "FROST",
+            "kind": "wolf",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "TUSK",
+            "kind": "boar",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRISTLE",
+            "kind": "boar",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "URSOK",
+            "kind": "bear",
+            "danger": 4,
+            "count": 1
+          },
+          {
+            "name": "KRAA",
+            "kind": "raven",
+            "danger": 1,
+            "count": 3
+          },
+          {
+            "name": "VIPER",
+            "kind": "snake",
+            "danger": 2,
+            "count": 2
+          }
+        ],
+        "hit": null,
+        "events": 35
+      }
+    },
+    {
+      "name": "4-dawn.jpg",
+      "bytes": 110017,
+      "sha256": "508d0c8f711ee4b1bbcaf263927a25d8425af4a47f847f69a78746ce393f5aef",
+      "quality": 82,
+      "info": {
+        "name": "dawn",
+        "ok": true,
+        "mismatches": [],
+        "day": 8,
+        "hour": 6,
+        "label": "DAY 8 — DAWN",
+        "state": {
+          "day": 8,
+          "hour": 6,
+          "health": 82,
+          "hunger": 44,
+          "warmth": 64,
+          "wood": 18,
+          "stone": 12,
+          "berries": 6,
+          "herbs": 8,
+          "meat": 2,
+          "fish": 1,
+          "fireFuel": 2,
+          "fireRadius": 6,
+          "wolvesRepelled": 12,
+          "nightsSurvived": 7,
+          "beaconStage": 3,
+          "shelterBuilt": true,
+          "spearReady": true,
+          "wolfDistance": null,
+          "dawnIn": "0:00",
+          "wolvesCircling": 0
+        },
+        "health": 82,
+        "hunger": 44,
+        "warmth": 64,
+        "wood": 18,
+        "stone": 12,
+        "berries": 6,
+        "herbs": 8,
+        "meat": 2,
+        "fish": 1,
+        "fireRadius": 6,
+        "fireFuel": 2,
+        "fireStatus": {
+          "fuel": 2,
+          "radius": 6,
+          "wolfDistance": null,
+          "dawnIn": "0:00",
+          "wolvesCircling": 0
+        },
+        "bossMove": null,
+        "bossTurns": null,
+        "beaconStage": 3,
+        "totals": {
+          "woodGathered": 118,
+          "stoneGathered": 64,
+          "berriesGathered": 53,
+          "herbsGathered": 31,
+          "fishCaught": 14,
+          "meatCooked": 11,
+          "crafted": 13,
+          "wolvesRepelled": 12,
+          "nightsSurvived": 7,
+          "hidesTaken": 6,
+          "bonesTaken": 9
+        },
+        "recipes": 32,
+        "creatures": [
+          {
+            "name": "GREYMAW",
+            "kind": "wolf boss",
+            "danger": 5,
+            "count": 1
+          },
+          {
+            "name": "ASHEN",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRAMBLE",
+            "kind": "wolf",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "FROST",
+            "kind": "wolf",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "TUSK",
+            "kind": "boar",
+            "danger": 3,
+            "count": 1
+          },
+          {
+            "name": "BRISTLE",
+            "kind": "boar",
+            "danger": 2,
+            "count": 1
+          },
+          {
+            "name": "URSOK",
+            "kind": "bear",
+            "danger": 4,
+            "count": 1
+          },
+          {
+            "name": "KRAA",
+            "kind": "raven",
+            "danger": 1,
+            "count": 3
+          },
+          {
+            "name": "VIPER",
+            "kind": "snake",
+            "danger": 2,
+            "count": 2
+          }
+        ],
+        "hit": null,
+        "events": 35
+      }
+    }
+  ],
+  "durationMs": 8033
+}

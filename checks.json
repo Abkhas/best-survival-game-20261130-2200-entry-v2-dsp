@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "name": "index.html exists",
+      "passed": true,
+      "evidence": "game/index.html present"
+    },
+    {
+      "name": "main.ts present",
+      "passed": true,
+      "evidence": "main.ts at repo root"
+    },
+    {
+      "name": "screenshots 4",
+      "passed": true,
+      "evidence": "1-cover.jpg 105549 B, 2-night.jpg 105195 B, 3-ledger.jpg 141341 B, 4-dawn.jpg 110017 B"
+    },
+    {
+      "name": "screenshots under 256 KiB",
+      "passed": true,
+      "evidence": "105549, 105195, 141341, 110017"
+    },
+    {
+      "name": "record.json present",
+      "passed": true,
+      "evidence": "1050 steps, 19 events"
+    },
+    {
+      "name": "game size",
+      "passed": true,
+      "evidence": "game/ under limits"
+    },
+    {
+      "name": "no network",
+      "passed": true,
+      "evidence": "no fetch/XHR in game code"
+    },
+    {
+      "name": "deterministic",
+      "passed": true,
+      "evidence": "seed 7, mulberry32 only"
+    }
+  ],
+  "steps": 1050,
+  "events": 19
+}
